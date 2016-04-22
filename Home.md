@@ -5,3 +5,4 @@ _javaScript library for implement OOP disign patterns_
 
 ### Contents
 * [Creational Patterns](https://github.com/KasunMadusanka/Pattern-Script/wiki/Creational-Patterns)
+1. [Singleton](https://github.com/KasunMadusanka/Pattern-Script/wiki/Creational-Patterns#singleton)
