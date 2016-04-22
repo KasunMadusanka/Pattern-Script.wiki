@@ -1,4 +1,6 @@
 # Pattern Script
 _javaScript library for implement OOP disign patterns_
 ***
-**'Pattern Script'** is a javaScript library which can be used to implement well known OOP design patterns in javaScript. This is under namespace **'ps'**, so you can convert your class to any pattern implemented object/class by using '`ps.<pattern name>`'.
+**'Pattern Script'** is a javaScript library which can be used to implement well known OOP design patterns in javaScript. This is under namespace **'ps'**, so you can convert your class to any pattern implemented object/class by using '`ps.<pattern name>`'.  
+
+### Contents
