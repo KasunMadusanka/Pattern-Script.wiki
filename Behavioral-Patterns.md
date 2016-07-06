@@ -64,7 +64,7 @@ removing student 1 from observers and notify book 2
 Student 1: book 1 given by teacher
 Student 2: book 2 given by teacher
 ```
-:arrow_up: [top](https://github.com/KasunMadusanka/Pattern-Script/wiki/Creational-Patterns#contents)
+:arrow_up: [top](https://github.com/KasunMadusanka/Pattern-Script/wiki/Behavioral-Patterns#contents)
 
 ***
 
@@ -80,6 +80,6 @@ _output_
 ```
 
 ```
-:arrow_up: [top](https://github.com/KasunMadusanka/Pattern-Script/wiki/Creational-Patterns#contents)
+:arrow_up: [top](https://github.com/KasunMadusanka/Pattern-Script/wiki/Behavioral-Patterns#contents)
 
 ***
