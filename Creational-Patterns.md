@@ -40,33 +40,6 @@ increment form y: 2
 increment form y: 3
 increment form x: 4
 ```
+:arrow_up: [top](https://github.com/KasunMadusanka/Pattern-Script/wiki/Creational-Patterns#contents)
 
 ***
-
-### _Observer_
-```javascript
-
-```
-**_example_**
-```javascript
-
-```
-_output_
-```
-
-```
-
-***
-
-### _Publisher-Subscriber_
-```javascript
-
-```
-**_example_**
-```javascript
-
-```
-_output_
-```
-
-```
