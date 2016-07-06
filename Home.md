@@ -6,3 +6,6 @@ _javaScript library for implement OOP disign patterns_
 ### Contents
 * [Creational Patterns](https://github.com/KasunMadusanka/Pattern-Script/wiki/Creational-Patterns)
  1. [Singleton](https://github.com/KasunMadusanka/Pattern-Script/wiki/Creational-Patterns#singleton)
+* [Behavioral Patterns](https://github.com/KasunMadusanka/Pattern-Script/wiki/Behavioral-Patterns)
+ 1. [Observer](https://github.com/KasunMadusanka/Pattern-Script/wiki/Behavioral-Patterns#observer)
+ 2. [Publisher-Subscriber](https://github.com/KasunMadusanka/Pattern-Script/wiki/Behavioral-Patterns#publisher-subscriber)
