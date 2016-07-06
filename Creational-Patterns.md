@@ -3,6 +3,8 @@ Goto : [Pattern Script Home](https://github.com/KasunMadusanka/Pattern-Script/wi
 ### Contents
 
 1. [Singleton](#singleton)
+2. [Observer](#observer)
+3. [Publisher-Subscriber](#publisher-subscriber)
 
 ***
 
@@ -39,3 +41,32 @@ increment form y: 3
 increment form x: 4
 ```
 
+***
+
+### _Observer_
+```javascript
+
+```
+**_example_**
+```javascript
+
+```
+_output_
+```
+
+```
+
+***
+
+### _Publisher-Subscriber_
+```javascript
+
+```
+**_example_**
+```javascript
+
+```
+_output_
+```
+
+```
