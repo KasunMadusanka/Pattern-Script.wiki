@@ -10,7 +10,7 @@ Goto : [Pattern Script Home](https://github.com/KasunMadusanka/Pattern-Script/wi
 
 ### _Singleton_
 ```javascript
-object ps.SingletonPattern(x);  // x, can be any js object
+object ps.SingletonPattern(x);  // x, can be any js object/class
 ```
 **_example_**
 ```javascript
