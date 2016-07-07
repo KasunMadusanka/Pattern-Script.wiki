@@ -66,6 +66,31 @@ Student 2: book 2 given by teacher
 ```
 :arrow_up: [top](https://github.com/KasunMadusanka/Pattern-Script/wiki/Behavioral-Patterns#contents)
 
+**_example for DOM_**
+```html
+<input id="observer-input" type="text" />
+<br />
+<p>Output 1: <br/><span id="observer-output1"></span></p>
+<p>Output 2: <br/><span id="observer-output2"></span></p>
+```
+```javascript
+var obvInput = new ps.ObserverPattern.Subject($('#observer-input')[0]);
+function observerNotifyFunc (dataFromInput) {
+    this.innerText = dataFromInput;
+}
+var obvOutput1 = new ps.ObserverPattern.Observer($('#observer-output1')[0], observerNotifyFunc);
+var obvOutput2 = new ps.ObserverPattern.Observer($('#observer-output2')[0], observerNotifyFunc);
+obvInput.addObserver(obvOutput1);
+obvInput.addObserver(obvOutput2);
+obvInput.onkeyup = function () {
+    this.notify(this.value);
+};
+```
+_output_
+```
+when you type in the input text box, you will see both of <p> tags are updating
+```
+
 ***
 
 ### _Publisher-Subscriber_
