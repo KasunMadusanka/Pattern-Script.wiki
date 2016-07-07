@@ -90,6 +90,7 @@ _output_
 ```
 when you type in the input text box, you will see both of <p> tags are updating
 ```
+:arrow_up: [top](https://github.com/KasunMadusanka/Pattern-Script/wiki/Behavioral-Patterns#contents)
 
 ***
 
