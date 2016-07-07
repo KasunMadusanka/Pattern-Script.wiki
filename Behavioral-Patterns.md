@@ -69,16 +69,76 @@ Student 2: book 2 given by teacher
 ***
 
 ### _Publisher-Subscriber_
+same as Observer, but this has functionality to subscribe for different keys in same publisher
 ```javascript
+Class ps.PublisherSubscriberPattern.Publisher(x);  // x : js class(function) for Publisher
+Class ps.PublisherSubscriberPattern.Subscriber(x, listenFunctionOnPublish);  // x : js class(function) for Subscriber, listenFunctionOnPublish: listen function to call when Publisher publish
+```
+**_properties / method definitions_**
+```javascript
+Publisher.subscriptions    // object of set of key:value pairs, where key is the subscription key and value is the array of subscribers
+Publisher.subscribe(newSubscriber, key<optional>)    // add Subscriber to subscriber array of given key, key is optional ('default' will use as key if key is not provided)
+Publisher.unsubscribe(subscriber, key<optional>)    // remove Subscriber from subscriber array of given key, key is optional ('default' will use as key if key is not provided)
+Publisher.publish(context, key<optional>)    // publish given context to all Subscribers in subscriber array of given key, key is optional ('default' will use as key if key is not provided)
 
+Subscriber.listen    // get or sets listen function of Subscriber
 ```
 **_example_**
 ```javascript
+function Teacher(){}
+Teacher = new ps.PublisherSubscriberPattern.Publisher(Teacher);
 
+function Student(){this.learningMetirial = 'some book';}
+Student = new ps.PublisherSubscriberPattern.Subscriber(Student, function(teacherData){
+    this.learningMetirial = teacherData;
+});
+
+var someTeacher = new Teacher();
+var someStudent1 = new Student();
+var someStudent2 = new Student();
+// subscribe student 1 to class 1
+someTeacher.subscribe(someStudent1, 'class1');
+// subscribe student 2 to class 2
+someTeacher.subscribe(someStudent2, 'class2');
+
+console.log('default books');
+console.log('Student 1: ' + someStudent1.learningMetirial);
+console.log('Student 2: ' + someStudent2.learningMetirial);
+
+console.log('publish book 1 to class 1');
+someTeacher.publish("book 1 given to class 1", 'class1');
+console.log('Student 1: ' + someStudent1.learningMetirial);
+console.log('Student 2: ' + someStudent2.learningMetirial);
+
+console.log('publish book 2 to class 2');
+someTeacher.publish("book 2 given to class 2", 'class2');
+console.log('Student 1: ' + someStudent1.learningMetirial);
+console.log('Student 2: ' + someStudent2.learningMetirial);
+
+console.log('unsubscribe student 1 from class 1');
+someTeacher.unsubscribe(someStudent1, 'class1');
+
+console.log('publish book 3 to class 1 and 2');
+someTeacher.publish("another book 3 to class 1", 'class1');
+someTeacher.publish("another book 3 to class 2", 'class2');
+console.log('Student 1: ' + someStudent1.learningMetirial);
+console.log('Student 2: ' + someStudent2.learningMetirial);
 ```
 _output_
 ```
-
+default books
+Student 1: some book
+Student 2: some book
+publish book 1 to class 1
+Student 1: book 1 given to class 1
+Student 2: some book
+publish book 2 to class 2
+Student 1: book 1 given to class 1
+Student 2: book 2 given to class 2
+unsubscribe student 1 from class 1
+publish book 3 to class 1 and 2
+Student 1: book 1 given to class 1
+Student 2: another book 3 to class 2
 ```
 :arrow_up: [top](https://github.com/KasunMadusanka/Pattern-Script/wiki/Behavioral-Patterns#contents)
 
